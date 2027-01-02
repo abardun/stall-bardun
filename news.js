@@ -1,7 +1,7 @@
 // Bardun Stall AB — News Feed
 // Auto-updated daily by news-update.js. Do not edit manually.
 window.BARDUN_NEWS = {
-  updated: "2027-01-01",
+  updated: "2027-01-02",
   articles: [
     {
         "title": "Ungt och gammalt på Mantorp",
